@@ -6,9 +6,4 @@ export interface ReviewCount {
     count: number;
 }
 export const review_counts_monthly: ReviewCount[] = [
-    {
-        url: "https://github.com/catornot",
-        name: "catornot",
-        count: 1,
-    },
 ]

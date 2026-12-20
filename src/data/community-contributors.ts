@@ -347,6 +347,11 @@ export const community_contributors: CommunityContributor[] = [
         name: "TheLavaLump",
     },
     {
+        url: "https://github.com/Tojioo",
+        icon: "https://avatars.githubusercontent.com/u/132622614?v=4&s=64",
+        name: "Tojioo",
+    },
+    {
         url: "https://github.com/USBDongleGoblin",
         icon: "https://avatars.githubusercontent.com/u/73048023?v=4&s=64",
         name: "USBDongleGoblin",

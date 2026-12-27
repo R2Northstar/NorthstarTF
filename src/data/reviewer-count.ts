@@ -112,11 +112,6 @@ export const review_counts_total: ReviewCount[] = [
         count: 5,
     },
     {
-        url: "https://github.com/evelynburger",
-        name: "evelynburger",
-        count: 1,
-    },
-    {
         url: "https://github.com/F1F7Y",
         name: "F1F7Y",
         count: 79,
@@ -164,6 +159,11 @@ export const review_counts_total: ReviewCount[] = [
     {
         url: "https://github.com/louvenarde",
         name: "louvenarde",
+        count: 1,
+    },
+    {
+        url: "https://github.com/lumiburger",
+        name: "lumiburger",
         count: 1,
     },
     {
